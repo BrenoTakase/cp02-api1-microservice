@@ -8,7 +8,7 @@ import jakarta.persistence.Id;
 import jakarta.persistence.Table;
 
 @Entity
-@Table(name = "concessionaria")
+@Table(name = "concessionarias")
 public class Concessionaria {
 
     @Id
@@ -19,6 +19,12 @@ public class Concessionaria {
 
     @Column(name = "preco_concessionaria", precision = 10, scale = 2, nullable = false)
     private BigDecimal preco;
+
+    @Column(name = "melhorVendedor_concessionaria")
+    private String melhorVendedor;
+
+    @Column(name = "carroMaisVendido_concessionaria")
+    private String carroMaisVendido;
 
     public Long getId() {
         return id;
@@ -43,4 +49,22 @@ public class Concessionaria {
     public void setPreco(BigDecimal preco) {
         this.preco = preco;
     }
+
+    public String getMelhorVendedor() {
+        return melhorVendedor;
+    }
+
+    public void setMelhorVendedor(String melhorVendedor) {
+        this.melhorVendedor = melhorVendedor;
+    }
+
+    public String getCarroMaisVendido() {
+        return carroMaisVendido;
+    }
+
+    public void setCarroMaisVendido(String carroMaisVendido) {
+        this.carroMaisVendido = carroMaisVendido;
+    }
+
+    
 }
